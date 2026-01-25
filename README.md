@@ -1,4 +1,5 @@
 CodeAlpha_JobBoard
+
  Job Board Platform API
 
 A RESTful Backend API built with **Node.js**, **Express**, and **MongoDB** to manage job listings and candidate applications. 
@@ -22,3 +23,9 @@ backend/
 │   ├── Job.js         # Backend Model
 │   └── Application.js # Backend Model
 ├── index.js           # API Logic & Routes
+
+Screenshots :
+
+<img width="1906" height="1075" alt="image" src="https://github.com/user-attachments/assets/ffbabb7e-53c2-485f-a97e-d2e0ec6454fc" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/20dcf499-04f4-4a61-8c22-834617a0696f" />
